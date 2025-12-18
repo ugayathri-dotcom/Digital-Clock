@@ -1,0 +1,17 @@
+body{
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+#clock
+{
+  color: pink;
+  font-size: 70px;
+  font-family: 'Times New Roman', Times, serif;
+  border: 3px solid pink;
+  border-radius: 30px;
+  padding: 20px 40px;
+}
